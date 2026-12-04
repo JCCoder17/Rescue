@@ -1,0 +1,22 @@
+{
+  "name": "Rescue - Daily Affirmations",
+  "short_name": "Rescue",
+  "description": "A calming affirmation whenever you need one.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7e7d6",
+  "theme_color": "#80461b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
